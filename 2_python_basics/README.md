@@ -185,15 +185,17 @@ print("Бали вище або рівні 75:", passed)
 Бали вище або рівні 75: [78, 92, 88]
 ```
 
+![Приклад Copilot у Jupyter Notebook](pictures/copilot_example.png)
+
 ## Скриншоти
 
 ### Запуск Python-файлу
 
 ![Python](pictures/python_run.png)
 
-### Виконання Jupyter Notebook
+### Панель змінних Jupyter
 
-![Jupyter Notebook](pictures/jupyter_run.png)
+![Змінні Jupyter](pictures/jupyter_run.png)
 
 ## Висновок
 
