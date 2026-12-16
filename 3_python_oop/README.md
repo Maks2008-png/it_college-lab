@@ -166,6 +166,10 @@ Validation test: Ім'я може містити лише літери!
 
 ![Виконання Jupyter Notebook](pictures/jupyter_run.png)
 
+### Збереження даних у users.txt
+
+![Файл users.txt](pictures/users_file.png)
+
 ## Висновок
 
 - У роботі створено два файли з реалізацією ООП: `.py` і `.ipynb`.
